@@ -189,7 +189,12 @@ def save_to_json(extracted_data):
         json.dump(extracted_data, json_outfile, indent=4, ensure_ascii=False)
 
 
+def welcome():
+    print("Welcome to the YouTube data extractor!")
+
+
 if __name__ == "__main__":
+    welcome()
     playlistId = get_playlist_id()
     # print("playlistId :", playlistId)
 
