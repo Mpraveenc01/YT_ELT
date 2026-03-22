@@ -195,6 +195,7 @@ def welcome():
 
 if __name__ == "__main__":
     welcome()
+    print("Starting data extraction...") #feature 2
     playlistId = get_playlist_id()
     # print("playlistId :", playlistId)
 
